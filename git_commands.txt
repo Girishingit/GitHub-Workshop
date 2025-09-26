@@ -1,0 +1,47 @@
+git status
+git commit -m "added new commands"
+git add .
+git push origin master
+git status
+git add .
+git status
+git commit -m "added new commands"
+git status
+git push origin master
+git push origin master
+git status
+git add .
+git status
+git commit -m "added new commands"
+git status
+git push origin master 
+git push origin master
+git push origin master
+git push origin master
+git remote -v
+git init
+git status
+git push origin master
+git rm --cached git_commands.txt
+git status
+git restore git_commands.txt
+git refresh
+git status
+git add .
+git commit -m "added new commands"
+git push origin master
+git push origin master --force
+git rm --cached git_commands.txt
+git status
+git status
+git restore git_commands.txt
+git add git_commands.txt
+git status
+git commit -m "added newly commited command"
+git push origin master
+git rm git_commands.txt
+git status
+git restore git_commands.txt
+git restore git_commands.txt
+git commit -m "added newly commited command"
+git restore git_commands.txt
