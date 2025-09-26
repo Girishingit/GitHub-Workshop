@@ -45,3 +45,6 @@ git restore git_commands.txt
 git restore git_commands.txt
 git commit -m "added newly commited command"
 git restore git_commands.txt
+
+
+This is some new changes
